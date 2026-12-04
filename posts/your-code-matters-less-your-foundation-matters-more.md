@@ -1,5 +1,5 @@
 ---
-title: Your code matters less, your foundation matters more
+title: Your code does not matter anymore
 date: December 4, 2026
 description: "Now that agents write most of the code, your own code has become cheap. The code that matters most is the foundation underneath it. Why a solid framework is worth more than ever, and why I am excited that Laravel now exists for Rust and Go."
 ---
