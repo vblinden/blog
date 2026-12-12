@@ -36,10 +36,16 @@ export const projects: Project[] = [
       "Product changelogs that stay in the loop. Publish once, show a public page, and surface updates in your app with an unread badge.",
   },
   {
-    name: "usefizz.dev",
-    url: "https://usefizz.dev",
+    name: "pssh.dev",
+    url: "https://pssh.dev",
     description:
-      "Deploy Laravel, Next.js, or static apps to your own VPS with Git push deploys, automatic HTTPS, and easy rollbacks.",
+      "Deploy GitHub repositories to your own servers with Docker. Push deploys, databases, queue workers, and easy rollbacks.",
+  },
+  {
+    name: "bookmarks.vblinden.dev",
+    url: "https://bookmarks.vblinden.dev",
+    description:
+      "End-to-end encrypted bookmark sync for Helium and other Chromium browsers. One sync phrase links your devices, and it is self-hostable.",
   },
 
   {
